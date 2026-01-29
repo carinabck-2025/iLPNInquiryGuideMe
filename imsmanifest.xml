@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6pfaJTJ6mcE_course_id" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">GuideMe_iLPN Inquiry</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="GuideMe_iLPN_Inquiry_ORG">
+    <organization identifier="GuideMe_iLPN_Inquiry_ORG">
+      <title>GuideMe_iLPN Inquiry</title>
+      <item identifier="Appliances_Cook_and_Bake_TechXpert_SCO" isvisible="true" identifierref="__6pfaJTJ6mcE_course_id_RES">
+        <title>GuideMe_iLPN Inquiry</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6pfaJTJ6mcE_course_id_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/6rN5W6lX4e8.png" />
+      <file href="story_content/6qr91umiegj_44100_48_0.mp3" />
+      <file href="story_content/video_6Z9yTbHcTkr_5_48_720x406.mp4" />
+      <file href="mobile/poster_6kVzdqTM3jP_video_6Z9yTbHcTkr_5_48_720x406.jpg" />
+      <file href="story_content/video_6Ybn3YcYkJw_5_48_406x406.mp4" />
+      <file href="mobile/poster_6CxbztZQvqV_video_6Ybn3YcYkJw_5_48_406x406.jpg" />
+      <file href="mobile/67UmxgpESpK.png" />
+      <file href="story_content/67HYd745qCN_44100_48_0.mp3" />
+      <file href="story_content/6raZHgl5ioW_44100_48_0.mp3" />
+      <file href="story_content/6UJaNbMrvBh_44100_48_0.mp3" />
+      <file href="story_content/6nQehdrhCaj_44100_48_0.mp3" />
+      <file href="story_content/video_5hF27PEITlv_5_48_406x406.mp4" />
+      <file href="mobile/poster_5vSzF2nF2li_video_5hF27PEITlv_5_48_406x406.jpg" />
+      <file href="mobile/64YAhm32fG2.png" />
+      <file href="story_content/5cPamfaWqeZ_44100_48_0.mp3" />
+      <file href="story_content/60vourr70dy_44100_48_0.mp3" />
+      <file href="story_content/video_6Xf37hUvNID_5_48_406x406.mp4" />
+      <file href="mobile/poster_6KQAURIqnrw_video_6Xf37hUvNID_5_48_406x406.jpg" />
+      <file href="mobile/5ivFZ50eEk6.png" />
+      <file href="story_content/5wAEr7hv3fq_44100_48_0.mp3" />
+      <file href="story_content/68890Vy119B_44100_48_0.mp3" />
+      <file href="story_content/video_5hYAC1JbltB_5_48_406x406.mp4" />
+      <file href="mobile/poster_64jd8LPGEXa_video_5hYAC1JbltB_5_48_406x406.jpg" />
+      <file href="mobile/5s1OZRbFk7a.png" />
+      <file href="story_content/6FJ81qEqNp1_44100_48_0.mp3" />
+      <file href="story_content/6dd0DWFTjSC_44100_48_0.mp3" />
+      <file href="story_content/video_6LWTLqNG2dt_5_48_406x406.mp4" />
+      <file href="mobile/poster_5bydb1asM4s_video_6LWTLqNG2dt_5_48_406x406.jpg" />
+      <file href="mobile/5dIuGleq1e6.png" />
+      <file href="story_content/5yrxBh68cAe_44100_48_0.mp3" />
+      <file href="story_content/61uc5z3hsCT_44100_48_0.mp3" />
+      <file href="story_content/video_5XfnvJeGHLE_5_48_720x406.mp4" />
+      <file href="mobile/poster_6hzfaBsIj6Q_video_5XfnvJeGHLE_5_48_720x406.jpg" />
+      <file href="meta.xml" />
+      <file href="story_content/6CALKAe2KvI.png" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5VmR2ILvwec.js" />
+      <file href="html5/data/js/6AnLPnZtQ28.js" />
+      <file href="html5/data/js/6ikFCxbSTnK.js" />
+      <file href="html5/data/js/6KydvMfiy6g.js" />
+      <file href="html5/data/js/6Lsapae5nGM.js" />
+      <file href="html5/data/js/6MBhY8LjUo8.js" />
+      <file href="html5/data/js/6P4sdlFA7CY.js" />
+      <file href="html5/data/js/6r37jSETsyr.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
